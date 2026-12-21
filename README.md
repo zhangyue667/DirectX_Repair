@@ -1,5 +1,5 @@
 # DirectX_Repair
-DirectX Repair Offical Blog
+DirectX Repair Offical Repo
 
 > DirectX Repair is a system-level utility that is easy to use. This is a **portable edition**: no installation is required; just run it directly.
 
